@@ -30,10 +30,11 @@ Each project is self-contained and can be run independently.
    - **Concepts used:** File reading, `random.choice()`, list manipulation.
 
 ### 7. **yt.py**
-   - A YouTube video downloader script.
-   - **Concepts used:** `pytube` library for downloading videos.
+   - A YouTube video downloader script with available format listing.
+   - **Concepts used:** `yt_dlp` library, dictionary configurations, iterating over lists, string formatting.
+
+### 8. **email_auto.py**
+   - Sends automated emails using Python.
+   - **Concepts used:** `smtplib` for SMTP connections, `email.mime` for creating messages, authentication handling, sending emails programmatically.
 
 ---
-
-
-
