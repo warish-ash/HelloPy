@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Follow-Up Drafter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>AI Follow-Up Drafter</h1>
+  <p>Generate a professional follow-up email</p>
+
+  <label>Recipient Type</label>
+  <select id="recipient">
+    <option>Recruiter</option>
+    <option>Client</option>
+    <option>Manager</option>
+    <option>Professor</option>
+    <option>General Professional</option>
+  </select>
+
+  <label>Context</label>
+  <textarea id="context" placeholder="e.g. Following up on an internship application sent last week"></textarea>
+
+  <label>Tone</label>
+  <select id="tone">
+    <option>Polite</option>
+    <option>Professional</option>
+    <option>Assertive</option>
+    <option>Short and Direct</option>
+  </select>
+
+  <button onclick="generateFollowUp()">Generate Follow-Up</button>
+
+  <h2>Generated Email</h2>
+  <pre id="output">Waiting for input...</pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
